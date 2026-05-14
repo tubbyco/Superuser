@@ -1,0 +1,231 @@
+.about-hero {
+    position: relative;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+
+    background-image: url("../img/hero-about.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Dark overlay */
+.about-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.75);
+    z-index: 1;
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.about-hero-title {
+    margin-bottom: 20px;
+    font-size: var(--font-hero);
+    font-weight: var(--font-weight-bold);
+    line-height: 1.25;
+}
+
+.about-hero-subtext {
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: var(--font-subtitle);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.4;
+    color: var(--color-white);
+}
+
+.about-label-white {
+    color: var(--color-white);
+}
+
+.about-section-title {
+    margin-bottom: 12px;
+    font-size: var(--font-header);
+    font-weight: var(--font-weight-regular);
+    line-height: 1.15;
+}
+
+.about-section-subtext {
+    font-size: var(--font-body);
+    font-weight: var(--font-weight-regular);
+    line-height: 1.5;
+}
+
+
+/*  Our Approach */
+.our-approach-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 150px;
+    align-items: start;
+}
+
+.our-approach-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 600px;
+}
+
+.step-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 96px;
+    padding: 24px 28px;
+    background: var(--color-card);
+    border-radius: 24px;
+}
+
+.step-icon {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+}
+
+.step-icon-placeholder {
+    border-radius: 50%;
+    background: #dfe7ee;
+}
+
+.step-text {
+    font-size: var(--font-subtitle);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.3;
+    color: var(--color-text);
+}
+
+/*  Accountability */
+p.section-trust-line {
+    margin-bottom: 30px;
+}
+
+h2.section-title-display {
+    margin-bottom: 15px;
+}
+
+.accountability-cta-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 150px;
+    align-items: center;
+}
+
+.accountability-cta-media {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.accountability-cta-media img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+}
+
+/* Footer */
+
+.footer {
+    padding: 60px 0;
+    /* half-ish of contact */
+    background: var(--color-bg);
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-links {
+    display: flex;
+    gap: 30px;
+}
+
+.footer-links a {
+    font-size: var(--font-body);
+    font-weight: var(--font-weight-regular);
+    color: var(--color-text);
+}
+
+.footer-logo img {
+    height: 28px;
+}
+
+
+@media (max-width: 990px) {
+    .about-hero {
+        min-height: 500px;
+    }
+
+    .about-hero-title {
+        font-size: 36px;
+    }
+
+    .about-hero-subtext {
+        font-size: 18px;
+        margin: 16px auto;
+    }
+
+    .section-title-display {
+        font-size: 30px;
+    }
+
+    .our-approach-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .step-text {
+        text-align: left;
+        font-size: 18px;
+    }
+
+
+    .accountability-cta-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        text-align: center;
+    }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+    }
+
+}
+
+@media (max-width: 640px) {
+    .about-hero {
+        min-height: 350px;
+    }
+
+    .about-hero-title {
+        font-size: 30px;
+    }
+
+    .about-hero-subtext {
+        font-size: 15px;
+    }  
+
+    .section-trust-line {
+        font-size: 16px;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+}

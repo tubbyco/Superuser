@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Superuser</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/contact.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+
+<body>
+  <div class="hero-wrapper">
+    <header class="header">
+      <div class="container header-inner">
+        <div class="logo">
+          <a href="index.html">
+            <img src="assets/img/sulogo.svg" alt="Superuser">
+          </a>
+        </div>
+
+        <nav class="nav">
+          <a href="services.html">Services</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="howitworks.html">How It Works</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <a href="#" class="btn btn-primary header-cta">Get Support</a>
+
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <div class="mobile-nav">
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="howitworks.html">How It Works</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="#" class="btn btn-primary mobile-nav-cta">Get Support</a>
+      </div>
+    </header>
+
+ <section class="contact-page section">
+  <div class="container">
+    <div class="contact-page-heading text-center">
+      <p class="section-label gradient-text">Contact Us</p>
+      <h1 class="contact-page-title">Let’s Resolve It</h1>
+      <p class="contact-page-subtext">Tell us what is happening.</p>
+    </div>
+
+    <div class="contact-page-inner">
+      <div class="contact-form-panel">
+        <form class="contact-page-form">
+          <div class="form-group form-group-full">
+            <label for="issue-type">Support Type</label>
+            <select id="issue-type" required>
+              <option value="">Select Support Type</option>
+              <option value="slow">Onsite Support</option>
+              <option value="email">Monthly / Recurring Support</option>
+            </select>
+          </div>
+
+          <div class="form-group form-group-full">
+           <label for="contact-name">Name</label>
+            <input type="text" id="contact-name" placeholder="Enter Your Name...">
+          </div>
+
+          <div class="form-group form-group-full">
+        <label for="description">
+          Description and File Upload
+        </label>
+            <textarea id="description" placeholder="Tell us what you are reaching out about..."></textarea>
+          </div>
+
+          <div class="form-group-full">
+            <label for="file-upload" class="upload-box">
+              <input type="file" id="file-upload" hidden>
+              <div class="upload-icon">
+                <img src="assets/img/icons/icon-upload.svg" alt="">
+              </div>
+              <p>Drag your file(s) or <span>browse</span></p>
+              <small>jpg, png, or svg</small>
+            </label>
+          </div>
+
+          <p class="form-urgent-cta">
+  Need immediate help? 
+  <a href="pricing.html" id="adhoc-trigger">Get support now</a>
+</p>
+
+          <button type="submit" class="btn btn-primary contact-submit-btn">
+            Fix My Computer Now
+          </button>
+        </form>
+      </div>
+
+      <div class="contact-image-panel">
+        <img src="assets/img/img-reliablesupport.webp" alt="Support team working">
+      </div>
+    </div>
+  </div>
+</section>
+  </div>
+
+   <footer class="footer">
+      <div class="container footer-inner">
+    
+        <div class="footer-logo">
+          <img src="assets/img/sulogo.svg" alt="Superuser">
+        </div>
+    
+        <div class="footer-links">
+          <a href="#">Faq</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+    
+      </div>
+    </footer>
+    
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

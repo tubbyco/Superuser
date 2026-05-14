@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Superuser — IT Support, Simplified</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --color-primary: #22B8B0;
+    --color-secondary: #1E7BFF;
+    --gradient-primary: linear-gradient(90deg, #22B8B0 0%, #1E7BFF 100%);
+    --color-text: #0F172A;
+    --color-bg: #F7FAFC;
+    --color-card: #F1F5F9;
+    --color-white: #FFFFFF;
+
+    --font-hero: 80px;
+    --font-header: 50px;
+    --font-title: 30px;
+    --font-subtitle: 24px;
+    --font-body: 18px;
+    --font-small: 16px;
+
+    --section-padding: clamp(60px, 8vw, 120px);
+    --hero-padding: 100px;
+    --container-padding: 20px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-size: var(--font-body);
+    font-weight: 500;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 var(--container-padding);
+  }
+
+  /* Utilities */
+  .gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+  .text-center { text-align: center; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: none;
+    border-radius: 999px;
+    padding: 16px 32px;
+    font-family: inherit;
+    font-size: var(--font-small);
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .btn-primary {
+    background: var(--gradient-primary);
+    color: var(--color-white);
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(30, 123, 255, 0.25);
+  }
+  .btn-secondary {
+    background: var(--color-white);
+    color: var(--color-text);
+    border: 1px solid var(--color-card);
+  }
+  .btn-secondary:hover {
+    background: var(--color-card);
+  }
+
+  /* Hero */
+  .hero {
+    padding: var(--hero-padding) 0;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .hero-eyebrow {
+    display: inline-block;
+    font-size: var(--font-small);
+    font-weight: 600;
+    color: var(--color-primary);
+    background: var(--color-card);
+    padding: 8px 16px;
+    border-radius: 999px;
+    margin-bottom: 24px;
+  }
+  .hero-title {
+    font-size: var(--font-hero);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    margin-bottom: 24px;
+  }
+  .hero-subtitle {
+    font-size: var(--font-body);
+    font-weight: 500;
+    color: var(--color-text);
+    opacity: 0.75;
+    max-width: 560px;
+    margin-bottom: 40px;
+  }
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  /* Hero Card (visual side) */
+  .hero-card {
+    background: var(--color-card);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.06);
+  }
+  .hero-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .hero-card-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 999px;
+    background: var(--color-primary);
+  }
+  .hero-card-title {
+    font-size: var(--font-subtitle);
+    font-weight: 600;
+  }
+  .hero-stat {
+    background: var(--color-white);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 16px;
+  }
+  .hero-stat:last-child { margin-bottom: 0; }
+  .hero-stat-label {
+    font-size: var(--font-small);
+    font-weight: 500;
+    opacity: 0.7;
+    margin-bottom: 8px;
+  }
+  .hero-stat-value {
+    font-size: var(--font-title);
+    font-weight: 700;
+  }
+
+  /* Responsive */
+  @media (max-width: 990px) {
+    :root {
+      --hero-padding: 60px;
+    }
+    .hero-grid {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+    .hero-title {
+      font-size: 36px;
+      line-height: 1.1;
+    }
+    .hero-subtitle {
+      font-size: var(--font-small);
+    }
+  }
+</style>
+</head>
+<body>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="hero-eyebrow">IT support, on demand</span>
+          <h1 class="hero-title">
+            Fix IT issues <span class="gradient-text">in minutes,</span> not days.
+          </h1>
+          <p class="hero-subtitle">
+            Superuser gives your team instant access to expert IT support — from password resets to network outages — all in one simple platform.
+          </p>
+          <div class="hero-actions">
+            <a href="#start" class="btn btn-primary">Start free trial</a>
+            <a href="#demo" class="btn btn-secondary">Book a demo</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <span class="hero-card-dot"></span>
+            <span class="hero-card-title">Live status</span>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-label">Avg. resolution time</div>
+            <div class="hero-stat-value gradient-text">7 min</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-label">Tickets resolved this week</div>
+            <div class="hero-stat-value">1,284</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-label">Customer satisfaction</div>
+            <div class="hero-stat-value">98.6%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
